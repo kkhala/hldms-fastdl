@@ -1,0 +1,4 @@
+*.bz2 binary
+*.bsp binary
+*.ain binary
+*.lst text working-tree-encoding=UTF-8

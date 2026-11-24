@@ -1,0 +1,9 @@
+# Original server-side files: keep them locally, publish only .bz2 copies.
+*.bsp
+*.ain
+downloadlists/
+
+# Temporary files.
+*.bz2.tmp
+__pycache__/
+*.py[cod]
